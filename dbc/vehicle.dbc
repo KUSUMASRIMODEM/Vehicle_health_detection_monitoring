@@ -1,0 +1,15 @@
+VERSION ""
+
+NS_ :
+    NS_DESC_
+
+BS_:
+
+BU_: ECU Dashboard
+
+BO_ 256 VehicleData: 8 ECU
+ SG_ Speed       : 0|8@1+ (1,0) [0|180] "km/h" Dashboard
+ SG_ RPM         : 8|16@1+ (1,0) [0|7000] "rpm" Dashboard
+ SG_ Temperature : 24|8@1+ (1,0) [0|150] "degC" Dashboard
+ SG_ Fuel        : 32|8@1+ (1,0) [0|100] "%" Dashboard
+ SG_ Battery     : 40|8@8+ (0.1,0) [0|20] "V" Dashboard
